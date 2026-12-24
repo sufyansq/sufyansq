@@ -35,13 +35,6 @@ I work at the intersection of **software engineering** and **visual design** —
 
 #### Elsewhere
 
-<p align="left">
-  <a href="https://www.instagram.com/flsufyans">
-    <img src="https://img.shields.io/badge/Instagram-@flsufyans-18181B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.tiktok.com/@flsufyans">
-    <img src="https://img.shields.io/badge/TikTok-@flsufyans-18181B?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
-</p>
+
 
 <sub>Arabic · Turkish · English &nbsp;|&nbsp; Erzurum, Türkiye</sub>
